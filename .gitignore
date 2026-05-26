@@ -1,0 +1,16 @@
+# Environment & secrets
+.env
+
+# Virtual environments
+.venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build artifacts
+dist/
+*.egg-info/

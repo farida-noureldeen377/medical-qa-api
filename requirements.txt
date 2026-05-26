@@ -1,0 +1,9 @@
+transformers
+datasets
+peft
+accelerate
+fastapi
+uvicorn
+python-dotenv
+huggingface_hub
+torch
